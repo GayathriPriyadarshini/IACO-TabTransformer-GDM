@@ -1,0 +1,13 @@
+# Initial dependency list inferred from the uploaded notebooks.
+# Verify compatibility and pin tested versions after a clean environment run.
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+xgboost
+catboost
+lightgbm
+torch
+pytorch-tabular
