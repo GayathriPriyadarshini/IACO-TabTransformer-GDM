@@ -27,26 +27,6 @@ that the reported results have been independently reproduced or clinically valid
 
 Add the two notebooks to this folder locally after reviewing and removing sensitive outputs.
 
-## Repository structure
-
-```text
-IACO_GDM/
-├── README.md
-├── requirements.txt
-├── .gitignore
-├── notebooks/
-├── src/
-├── data/
-│   ├── raw/
-│   ├── interim/
-│   └── processed/
-├── results/
-│   ├── figures/
-│   └── tables/
-├── docs/
-└── tests/
-```
-
 ## Software environment
 
 The notebooks use Python and packages including NumPy, pandas, Matplotlib, Seaborn,
@@ -87,6 +67,10 @@ Before treating performance values as final research results, verify:
 - that reported metrics are calculated from an untouched test set;
 - that experiments can be reproduced using recorded seeds and package versions.
 
+## Dataset 
+GDM Dataset
+- https://doi.org/10.6084/m9.figshare.21806472
+- https://www.kaggle.com/datasets/hasibur013/diabetes-dataset
 
 ## Disclaimer
 
