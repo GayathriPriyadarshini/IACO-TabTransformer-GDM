@@ -87,16 +87,6 @@ Before treating performance values as final research results, verify:
 - that reported metrics are calculated from an untouched test set;
 - that experiments can be reproduced using recorded seeds and package versions.
 
-## Current status
-
-- [x] Initial notebooks prepared.
-- [ ] Confidentiality and output review.
-- [ ] Repository documentation reviewed.
-- [ ] Data paths made portable.
-- [ ] Environment versions pinned after successful testing.
-- [ ] Leakage and evaluation audit completed.
-- [ ] Reproducibility run completed.
-- [ ] Results and figures verified.
 
 ## Disclaimer
 
